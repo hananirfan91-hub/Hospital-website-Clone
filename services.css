@@ -1,0 +1,247 @@
+@import url('https://fonts.googleapis.com/css2?family=Yellowtail&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+body,html{
+    width: 100%;
+    height: 100vh;
+    background-color:rgb(0, 0, 0);
+}
+header{
+   width: 100vw;
+   height: 5rem;
+   border-bottom: 1px solid white;
+   position: sticky;
+   top: 0;
+   background-color:black;
+}
+nav{
+    width: 100%;
+    height: 5rem; 
+    font-family: sans-serif;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+h1{
+    font-family: "Yellowtail",cursive;
+    padding-left: 1rem;
+}
+.navigation{
+    display: flex;
+    justify-content: space-around;
+    gap: 2rem;
+    position: relative;
+    right: 1rem;
+    
+}
+.navigation a:hover{
+    padding-bottom: 1rem;
+    color: #800080cc;
+    border-bottom: 5px;
+    border-bottom: 2px solid #800080cc;
+    transition: 0.3s linear;
+}
+.main{
+    background: linear-gradient(to bottom left , #800080cc, rgba(0,0, 0, 1));
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    height: calc(100vh - 5rem);
+    align-items: center;
+    padding-left:2rem; 
+}
+.main .left{
+     font-size: 1rem;
+     font-family: Arial, Helvetica, sans-serif;
+
+}
+.main .left h2{
+  color: white;
+  font-size: 2rem;
+}
+.main .left p{
+    font-size: 1rem;
+    color: gray;
+    letter-spacing: none;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 2rem;    
+}
+.btn{
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+    position: relative;
+    top: 30px;
+   align-items: center;
+    
+}
+#con{
+    background-color: rgb(8, 8, 8);
+    color: white;
+   border-radius: 30px;
+    display: block;
+    height: 4em;
+    outline-style: solid;
+    width: 12em;
+    -webkit-text-stroke: 2px solid white;
+    
+}
+
+#con:hover{
+    background-color: white;
+    color: #800080cc;
+    transition: 0.3s ease-in;
+   
+}
+#aboutus{
+        background-color: rgb(0, 0, 0);
+    color: white;
+   border-radius: 30px;
+  outline-style: solid;
+  -webkit-text-stroke: 2px solid white;
+    display: block;
+    height: 4em;
+    width: 12em;
+}
+#aboutus:hover{
+  background-color: white;
+    color:#800080cc;
+    transition: 0.3s ease-in;
+}
+/* Why Choose Us */
+    .why-choose {
+      background: rgba(255, 255, 255, 0.05);
+      padding: 2rem;
+      border-radius: 10px;
+      margin-bottom: 3rem;
+    }
+
+    .why-choose h2{
+        color: #800080cc;
+    }
+     .why-choose li{
+        color: white;
+     }
+    .why-choose ul {
+      list-style: none;
+      padding-left: 0;
+    }
+
+    .why-choose li {
+      margin-bottom: 0.5rem;
+    }
+
+    /* Booking Form */
+    .booking {
+      background: rgba(255, 255, 255, 0.05);
+      padding: 2rem;
+      border-radius: 10px;
+      
+      margin-bottom: 3rem;
+      background-image: url(—Pngtree—original\ purple\ blue\ black\ gradient_1296648.jpg);
+      background-repeat: no-repeat;
+      background-size: contain;
+      
+    }
+
+
+    .booking form {
+      display: grid;
+      gap: 1rem;
+      justify-content: center;
+     position: relative;
+     right: 300px;
+      align-items: center;
+      
+    }
+    .booking h2{
+        color: #800080cc;
+        position: relative;
+        left: 340px;
+        padding-bottom: 10px;
+    }
+
+    .booking input,
+    .booking select,
+    .booking button {
+      padding: 0.8rem;
+      border: none;
+      
+      border-radius: 5px;
+      font-size: 1rem;
+    }
+
+    .booking input,
+    .booking select {
+      width: 250%;
+    }
+
+    .booking button {
+      background: purple;
+      color: white;
+      cursor: pointer;
+      transition: linear 0.3s;
+    }
+
+    .booking button:hover {
+      background: darkviolet;
+    }
+
+.footer {
+    height: 200px;
+    width: 100%;
+    flex-wrap: wrap;
+    background-color: rgb(0, 0, 0);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+   
+   
+    align-items: center;
+    gap: 30px;
+}
+
+footer p {
+    background-color: rgb(37, 36, 36);
+    width: 100%;
+    height: 20%;
+    position: relative;
+    text-align: center;
+    color: magenta;
+    margin: 0;
+    padding: 10px 0;
+}
+
+.info {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+
+
+.footer a{
+    text-decoration: none;
+    font-weight: bold;
+    color: purple;   
+}
+
+.footer a:hover {
+
+    color: magenta;
+    transition: 0.3s ease-in-out;
+}
+
+.Social {
+    gap: 30px;
+    flex-direction: row;
+    display: flex;
+    justify-content: center;
+}
